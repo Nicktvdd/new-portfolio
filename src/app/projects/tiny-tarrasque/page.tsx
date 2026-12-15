@@ -243,7 +243,7 @@ export default function TinyTarrasquePage() {
         </section>
 
         <section className="grid gap-10 md:grid-cols-[1fr_1.3fr]">
-          <SectionHeading eyebrow="What this shows" title={<>If you&apos;re hiring <Serif>a CTO or founding engineer.</Serif></>} />
+          <SectionHeading eyebrow="What this shows" title={<>How I approach <Serif>a first product.</Serif></>} />
           <div className="flex flex-col gap-5">
             <p className="text-lg text-muted text-pretty">
               Tiny Tarrasque is a small product with serious foundations. It&apos;s how I&apos;d approach a

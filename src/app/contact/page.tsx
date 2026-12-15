@@ -29,8 +29,7 @@ export default function ContactPage() {
           {site.availability} · <span className="whitespace-nowrap">{site.where}</span>
         </StatusPill>
         <p className="max-w-md text-lg text-muted text-pretty">
-          Hiring a CTO or founding engineer, building a team, or just want to talk products, tabletop games or teaching
-          people to code? I&apos;d love to hear from you.
+          Got an interesting opportunity, or want to talk products, tabletop games or teaching people to code? I&apos;d love to hear from you.
         </p>
         <p className="max-w-md text-sm text-muted">{site.logistics}</p>
         <ul className="flex flex-col divide-y divide-line border-y border-line">

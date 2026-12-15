@@ -102,7 +102,7 @@ export default function HomePage() {
 
       <ClosingCta
         title="Grab a tea, roll some dice, build something good."
-        body={`${site.availability}. ${site.logistics}`}
+        body="Got an interesting opportunity, or just want to talk products and tabletop games? Get in touch."
         primary={{ href: "/contact", label: "Get in touch" }}
       />
     </>

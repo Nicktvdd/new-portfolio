@@ -29,8 +29,8 @@ const fields = [
   },
   {
     label: "Status",
-    value: "Founder, open to interesting roles",
-    note: "Running Tiny Tarrasque full time. A great team still gets my attention, and no visa is needed.",
+    value: "Founder",
+    note: "Building Tiny Tarrasque, a character sheet app for tabletop RPG groups.",
     highlight: true,
   },
 ];
@@ -108,8 +108,7 @@ export default function AboutPage() {
             </p>
             <p>
               Health still runs my day: gym, good food, meditation, and lately skateboarding again. These days I&apos;m growing
-              Tiny Tarrasque, and I&apos;m still open to interesting roles, especially as a CTO or founding engineer. If
-              you&apos;re building something with great people, let&apos;s talk. ✨
+              Tiny Tarrasque. If you&apos;re building something with great people, let&apos;s talk. ✨
             </p>
           </div>
         </section>

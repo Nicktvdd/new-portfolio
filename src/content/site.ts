@@ -7,7 +7,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/nick-van-den-dungen/",
   github: "https://github.com/Nicktvdd",
   cv: "/nick-van-den-dungen-cv.pdf",
-  availability: "Founder of Tiny Tarrasque, open to interesting roles",
+  availability: "Founder of Tiny Tarrasque",
   where: "Helsinki or remote",
   logistics: "Based in Helsinki and free to work in Finland, no visa needed.",
   description:

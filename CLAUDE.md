@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Nick van den Dungen's personal portfolio, live at https://www.nickvandendungen.com/. Positioning: full-stack engineer and founder of Tiny Tarrasque (live on Google Play and the App Store since 3 Dec 2026; site tinytarrasque.com). He runs it full time and is open to interesting roles, especially CTO / founding engineer. Never describe Nick as "senior". Next.js 16 (App Router), React 19, TypeScript (strict), Tailwind CSS 4, Motion (`motion/react`).
+Nick van den Dungen's personal portfolio, live at https://www.nickvandendungen.com/. Positioning: full-stack engineer and founder of Tiny Tarrasque (live on Google Play and the App Store since 3 Dec 2026; site tinytarrasque.com). Don't describe him as job-seeking or "open to roles" anywhere on the site or CV; a soft "got an interesting opportunity? get in touch" invitation is fine. Never describe Nick as "senior". Next.js 16 (App Router), React 19, TypeScript (strict), Tailwind CSS 4, Motion (`motion/react`).
 
 ## Commands
 
