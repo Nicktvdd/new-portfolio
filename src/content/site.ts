@@ -7,11 +7,11 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/nick-van-den-dungen/",
   github: "https://github.com/Nicktvdd",
   cv: "/nick-van-den-dungen-cv.pdf",
-  availability: "Open to CTO, founding-engineer & full-stack roles",
+  availability: "Founder of Tiny Tarrasque, open to interesting roles",
   where: "Helsinki or remote",
-  logistics: "Based in Helsinki, free to work in Finland (no visa needed) and available right away.",
+  logistics: "Based in Helsinki and free to work in Finland, no visa needed.",
   description:
-    "Founder-minded full-stack engineer in Helsinki. Now building Tiny Tarrasque, an offline-first tabletop RPG app; before that, Lead Full Stack Engineer at Soil Scout (6.5M+ sensor uploads an hour).",
+    "Full-stack engineer in Helsinki and founder of Tiny Tarrasque, an offline-first fifth-edition character sheet app on Google Play and the App Store. Before that, Lead Full Stack Engineer at Soil Scout (6.5M+ sensor uploads an hour).",
 } as const;
 
-export const alphaMailto = `mailto:${site.email}?subject=${encodeURIComponent("Tiny Tarrasque alpha")}`;
+export const tinyTarrasqueUrl = "https://tinytarrasque.com";

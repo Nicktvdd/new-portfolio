@@ -3,12 +3,12 @@ import ClosingCta from "@/components/ClosingCta";
 import PhoneFrame from "@/components/PhoneFrame";
 import Reveal from "@/components/Reveal";
 import { BackLink, Container, Eyebrow, FactList, SectionHeading, Serif, StatusPill } from "@/components/ui";
-import { alphaMailto } from "@/content/site";
+import { tinyTarrasqueUrl } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Tiny Tarrasque — case study",
   description:
-    "How Nick van den Dungen is founding Tiny Tarrasque: an offline-first tabletop RPG character sheet app with a game-agnostic rules engine, rules stored as data, and an AI-native development workflow.",
+    "How Nick van den Dungen founded Tiny Tarrasque: an offline-first tabletop RPG character sheet app with a game-agnostic rules engine, rules stored as data, and an AI-native development workflow.",
   alternates: { canonical: "/projects/tiny-tarrasque" },
 };
 
@@ -16,7 +16,7 @@ const facts = [
   { label: "Role", value: "Founder: product, design & engineering" },
   { label: "Platforms", value: "Android, iOS & web from one codebase" },
   { label: "Stack", value: "TypeScript, React Native, Expo, Zustand, Jest" },
-  { label: "Status", value: "Friends alpha Oct 2026 · Public beta Dec 2026" },
+  { label: "Status", value: "Live on Google Play and the App Store since 3 Dec 2026" },
 ];
 
 const screens = [
@@ -47,7 +47,7 @@ const decisions = [
   },
   {
     title: "Rules live in data files",
-    body: "The fifth-edition SRD 5.2.1 lives in validated JSON rule packs. Adding a class means adding data, and homebrew will later drop in as one more pack you can switch off.",
+    body: "The fifth-edition SRD 5.2.1 lives in validated JSON rule packs. Adding a class means adding data, and homebrew drops in as one more pack, built in the app's editor or imported from a file.",
   },
   {
     title: "Never lose a character",
@@ -82,13 +82,13 @@ const stats = [
   { value: "6 weeks", label: "from first commit to a playable app" },
   { value: "110+", label: "commits" },
   { value: "85", label: "test files" },
-  { value: "15 Dec", label: "public beta target" },
+  { value: "3 Dec", label: "live in both app stores" },
 ];
 
 const roadmap = [
   { when: "Oct 2026", title: "Friends alpha", body: "Fighter and Wizard, over-the-air updates, and weekly releases driven by what testers struggle with." },
-  { when: "Dec 2026", title: "Public beta", body: "All 12 classes, homebrew import v1, crash reporting, and builds in the app stores." },
-  { when: "Mar 2027", title: "v1.0", body: "Accounts, cloud sync and automatic backup. Sync is the first reason to pay." },
+  { when: "Dec 2026", title: "In the app stores", body: "All 12 classes, levels 1 to 20, the homebrew editor, crash reporting, and a launch on Google Play and the App Store." },
+  { when: "Next", title: "Cloud sync", body: "Accounts, cloud sync and automatic backup: the first paid extra. The sheet itself stays free." },
   { when: "2027 →", title: "Grow", body: "Party and GM view, AI backstories inside the subscription, then a rule-pack SDK for publishers." },
 ];
 
@@ -104,7 +104,7 @@ export default function TinyTarrasquePage() {
             <br />
             <Serif>A character sheet that keeps up with the table.</Serif>
           </h1>
-          <StatusPill>Friends alpha: October 2026</StatusPill>
+          <StatusPill>Live on Google Play and the App Store</StatusPill>
         </div>
         <FactList facts={facts} />
       </Container>
@@ -227,7 +227,7 @@ export default function TinyTarrasquePage() {
           <SectionHeading
             eyebrow="Roadmap & business"
             title={<>Each phase ends with <Serif>a real player test.</Serif></>}
-            intro="Each milestone has a usability gate tested with a real player. For the beta, a stranger installs the app from the store listing, builds a character and plays levels 1–5 without help. If a gate fails, the next phase starts by fixing it, and dates only move by cutting scope."
+            intro="Each milestone has a usability gate tested with a real player. For the store launch, the gate was a stranger installing the app from the store listing, building a character and playing levels 1–5 without help. If a gate fails, the next phase starts by fixing it, and dates only move by cutting scope."
           />
           <ol className="grid gap-4 md:grid-cols-4">
             {roadmap.map((r, i) => (
@@ -257,11 +257,11 @@ export default function TinyTarrasquePage() {
       <ClosingCta
         title={
           <>
-            Want to test it <Serif>at your table?</Serif>
+            Try it <Serif>at your table.</Serif>
           </>
         }
-        body="The friends alpha starts in October, Android first. Drop me a line and I'll send you a build."
-        primary={{ href: alphaMailto, label: "Join the alpha" }}
+        body="Free on Google Play and the App Store, or in your browser. No account, no ads, and it works offline."
+        primary={{ href: tinyTarrasqueUrl, label: "Get the app" }}
         secondary={{ href: "/contact", label: "Other questions" }}
       />
     </>

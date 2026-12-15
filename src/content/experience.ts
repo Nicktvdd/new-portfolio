@@ -12,7 +12,7 @@ export const experience: ExperienceItem[] = [
     company: "Tiny Tarrasque",
     period: "Jun 2026 – now",
     current: true,
-    desc: "Building an offline-first tabletop RPG companion app solo: product discovery, architecture, AI-assisted delivery, testing with real players and the path to a paid tier.",
+    desc: "Building an offline-first tabletop RPG character sheet app solo: product discovery, architecture, AI-assisted delivery and testing with real players. Launched on Google Play and the App Store in December 2026, with weekly updates since.",
   },
   {
     title: "Full Stack → Lead Full Stack Engineer",

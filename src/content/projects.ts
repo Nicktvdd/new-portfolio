@@ -28,8 +28,8 @@ export const featured: FeaturedProject[] = [
     title: "Tiny Tarrasque",
     label: "Founder · Jun 2026 – now",
     summary:
-      "An offline-first character sheet for tabletop RPG groups who play around a real table. I'm building it on my own, with AI agents.",
-    outcome: "Friends alpha Oct 2026 · beta Dec 2026",
+      "An offline-first character sheet for tabletop RPG groups who play around a real table. I build it on my own, with AI agents, and ship updates every week.",
+    outcome: "Live on Google Play and the App Store since December 2026",
     tags: ["TypeScript", "React Native", "Expo", "AI agents"],
     href: "/projects/tiny-tarrasque",
     cta: "Read the case study",

@@ -25,7 +25,7 @@ export default function HomePage() {
               You set the goal, I find the route.
             </h1>
             <p className="max-w-xl text-lg text-muted text-pretty md:text-xl">
-              I&apos;m a full-stack engineer in Helsinki. Before software, I was a wilderness guide in Finnish Lapland,
+              I&apos;m a full-stack engineer in Helsinki and the founder of Tiny Tarrasque. Before software, I was a wilderness guide in Finnish Lapland,
               leading snowmobile tours and northern-lights trips. I still do the same job: get a group from A to B, safely
               and in good spirits.
             </p>

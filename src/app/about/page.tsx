@@ -29,8 +29,8 @@ const fields = [
   },
   {
     label: "Status",
-    value: "Open to new roles",
-    note: "CTO, founding engineer or full-stack. Available right away, no visa needed.",
+    value: "Founder, open to interesting roles",
+    note: "Running Tiny Tarrasque full time. A great team still gets my attention, and no visa is needed.",
     highlight: true,
   },
 ];
@@ -103,13 +103,13 @@ export default function AboutPage() {
             <p>
               At Soil Scout I went from Full Stack Engineer to Lead Full Stack Engineer, leading development of The Hub,
               the dashboard for our buried soil sensors. In June the company moved on to a different product and my role
-              ended, so now I&apos;m building something of my own: Tiny Tarrasque, an app for people who play tabletop
-              role-playing games together.
+              ended, so I built something of my own: Tiny Tarrasque, an app for people who play tabletop role-playing
+              games together. It&apos;s been on Google Play and the App Store since December.
             </p>
             <p>
-              Health still runs my day: gym, good food, meditation, and lately skateboarding again. Now I&apos;m looking
-              for my next team, ideally as a CTO or founding engineer. If you&apos;re building something with great
-              people, let&apos;s talk. ✨
+              Health still runs my day: gym, good food, meditation, and lately skateboarding again. These days I&apos;m growing
+              Tiny Tarrasque, and I&apos;m still open to interesting roles, especially as a CTO or founding engineer. If
+              you&apos;re building something with great people, let&apos;s talk. ✨
             </p>
           </div>
         </section>
@@ -292,7 +292,7 @@ export default function AboutPage() {
       </Container>
 
       <ClosingCta
-        title="Looking for someone to join your team?"
+        title="Building something with great people?"
         body="Tell me what you're building. Grab a tea, roll some dice, build something good."
         primary={{ href: "/contact", label: "Get in touch" }}
         secondary={{ href: "/projects", label: "See my work" }}

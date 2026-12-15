@@ -42,7 +42,7 @@ export const route: RouteStop[] = [
     place: "You are here",
     year: "2026",
     title: "Tiny Tarrasque",
-    desc: "Founding an app for people who play tabletop role-playing games together.",
+    desc: "Founded an app for people who play tabletop role-playing games together. In the app stores since December.",
     current: true,
   },
 ];
