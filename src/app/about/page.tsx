@@ -39,7 +39,7 @@ const scores: Score[] = [
   { ability: "Strength", value: "6.5M+", note: "sensor uploads an hour, kept running" },
   { ability: "Dexterity", value: "Full", note: "stack: web, mobile, backend, infra" },
   { ability: "Constitution", value: "BSc", note: "sport science, and still training" },
-  { ability: "Intelligence", value: "85", note: "test files guarding one solo app" },
+  { ability: "Intelligence", value: "17k", note: "automated tests guarding one solo app" },
   { ability: "Wisdom", value: "200+", note: "code reviews given at Hive" },
   { ability: "Charisma", value: "10+", note: "years teaching and guiding groups" },
 ];

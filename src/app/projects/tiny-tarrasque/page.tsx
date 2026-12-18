@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ClosingCta from "@/components/ClosingCta";
-import PhoneFrame from "@/components/PhoneFrame";
+import Image from "next/image";
 import Reveal from "@/components/Reveal";
 import { BackLink, Container, Eyebrow, FactList, SectionHeading, Serif, StatusPill } from "@/components/ui";
 import { tinyTarrasqueUrl } from "@/content/site";
@@ -20,10 +20,14 @@ const facts = [
 ];
 
 const screens = [
-  { src: "/projects/tiny-tarrasque/creator.webp", alt: "Character creator, step 1 of 7: choose your origin", caption: "A 7-step character creator" },
-  { src: "/projects/tiny-tarrasque/sheet.webp", alt: "Live character sheet with combat stats and weapon attacks", caption: "The live sheet, built for the table" },
-  { src: "/projects/tiny-tarrasque/roll.webp", alt: "Attack roll result with arithmetic breakdown", caption: "Tap any bonus to roll" },
-  { src: "/projects/tiny-tarrasque/spells.webp", alt: "Spellcasting dashboard with spell slots and cantrips", caption: "Spells, slots and rests" },
+  { src: "/projects/tiny-tarrasque/store-combat.webp", alt: "Your whole turn on one screen: Action, Bonus Action and Reaction tracked as you play" },
+  { src: "/projects/tiny-tarrasque/store-dice.webp", alt: "Nat 20s feel like nat 20s: a critical hit doubles the damage dice for you" },
+  { src: "/projects/tiny-tarrasque/store-spells.webp", alt: "Every spell ready to cast: slots, schools and Concentration on the card" },
+  { src: "/projects/tiny-tarrasque/store-skills.webp", alt: "Terry does the math: every bonus added up from your choices" },
+  { src: "/projects/tiny-tarrasque/store-level-up.webp", alt: "Level up with a fanfare: every choice asked, nothing missed" },
+  { src: "/projects/tiny-tarrasque/store-offline.webp", alt: "No signal? No problem. No account; your heroes stay on your phone" },
+  { src: "/projects/tiny-tarrasque/store-themes.webp", alt: "Make it yours: four themes, one of them light, compact or roomy" },
+  { src: "/projects/tiny-tarrasque/store-share.webp", alt: "Show off your hero: a hero card for Discord, WhatsApp or anywhere" },
 ];
 
 const features = [
@@ -70,7 +74,7 @@ const aiPractices = [
   },
   {
     title: "Checks before anything ships",
-    body: "A verify step (a TypeScript build plus 85 test files) must pass, CI runs on every PR, and a ship-check runs before any PR opens. One branch, one PR per task.",
+    body: "A verify step (a TypeScript build plus 1,100+ test files and about 17,000 automated tests) must pass, CI runs on every PR, and a ship-check runs before any PR opens. One branch, one PR per task.",
   },
   {
     title: "Memory and planning",
@@ -80,14 +84,14 @@ const aiPractices = [
 
 const stats = [
   { value: "6 weeks", label: "from first commit to a playable app" },
-  { value: "110+", label: "commits" },
-  { value: "85", label: "test files" },
   { value: "3 Dec", label: "live in both app stores" },
+  { value: "11 days", label: "from launch to version 1.1" },
+  { value: "17,000", label: "automated tests on every change" },
 ];
 
 const roadmap = [
   { when: "Oct 2026", title: "Friends alpha", body: "Fighter and Wizard, over-the-air updates, and weekly releases driven by what testers struggle with." },
-  { when: "Dec 2026", title: "In the app stores", body: "All 12 classes, levels 1 to 20, the homebrew editor, crash reporting, and a launch on Google Play and the App Store." },
+  { when: "Dec 2026", title: "In the app stores", body: "All 12 classes, levels 1 to 20, the homebrew editor, crash reporting, and a launch on Google Play and the App Store. Version 1.1 followed eleven days later, then a release every week." },
   { when: "Next", title: "Cloud sync", body: "Accounts, cloud sync and automatic backup: the first paid extra. The sheet itself stays free." },
   { when: "2027 →", title: "Grow", body: "Party and GM view, AI backstories inside the subscription, then a rule-pack SDK for publishers." },
 ];
@@ -114,19 +118,23 @@ export default function TinyTarrasquePage() {
           role="region"
           aria-label="App screenshots"
           tabIndex={0}
-          className="mx-auto flex max-w-6xl snap-x snap-mandatory gap-6 overflow-x-auto px-5 pb-4 [mask-image:linear-gradient(to_right,transparent,black_20px,black_calc(100%-20px),transparent)] sm:px-8 lg:justify-center lg:overflow-visible lg:[mask-image:none]"
+          className="mx-auto flex max-w-6xl snap-x snap-mandatory gap-6 overflow-x-auto px-5 pb-4 [mask-image:linear-gradient(to_right,transparent,black_20px,black_calc(100%-20px),transparent)] sm:px-8"
         >
           {screens.map((s, i) => (
-            <figure key={s.src} className="flex w-52 shrink-0 snap-center flex-col items-center gap-4 md:w-56">
-              <PhoneFrame src={s.src} alt={s.alt} priority={i < 2} className={`w-full ${i % 2 ? "lg:translate-y-8" : ""}`} />
-              <figcaption className={`text-center text-sm text-muted ${i % 2 ? "lg:translate-y-8" : ""}`}>
-                {s.caption}
-              </figcaption>
-            </figure>
+            <Image
+              key={s.src}
+              src={s.src}
+              alt={s.alt}
+              width={720}
+              height={1280}
+              priority={i < 2}
+              sizes="(min-width: 768px) 240px, 60vw"
+              className="w-52 shrink-0 snap-center rounded-[1.6rem] shadow-2xl shadow-black/25 ring-1 ring-black/10 md:w-60"
+            />
           ))}
         </div>
-        <p aria-hidden="true" className="mt-2 text-center text-xs font-medium text-muted lg:hidden">
-          Swipe for more screens →
+        <p aria-hidden="true" className="mt-2 text-center text-xs font-medium text-muted">
+          Swipe or scroll for more screens →
         </p>
       </section>
 

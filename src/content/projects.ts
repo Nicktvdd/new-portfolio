@@ -33,7 +33,7 @@ export const featured: FeaturedProject[] = [
     tags: ["TypeScript", "React Native", "Expo", "AI agents"],
     href: "/projects/tiny-tarrasque",
     cta: "Read the case study",
-    note: "85 test files before anything counts as done",
+    note: "17,000 automated tests on every change",
     image: { src: "/projects/tiny-tarrasque/sheet.webp", alt: "Tiny Tarrasque character sheet on a phone", phone: true },
   },
   {

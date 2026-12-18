@@ -12,7 +12,7 @@ const principles = [
   },
   {
     title: "Six weeks, solo",
-    body: "From first commit to a playable app, with 85 test files along the way.",
+    body: "From first commit to a playable app. Now about 17,000 automated tests run on every change.",
   },
   {
     title: "AI in the product, later",
